@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Nama** | |
-| **Kelas** | |
-| **NIM** | |
+| **Nama** | Fachmi Amrullah|
+| **Kelas** | I251B |
+| **NIM** | 312510246 |
 | **Mata Kuliah** | Pemrograman Web |
 
 ---
@@ -167,17 +167,9 @@ Admin tidak dapat mengubah role akunnya sendiri agar tidak terkunci dari hak adm
 | 12 | Login admin, ubah role pengguna | Role berubah; tombol Hapus muncul untuk admin |
 
 ## 8. Screenshot
+<img width="792" height="565" alt="Screenshot 2026-12-07 142430" src="https://github.com/user-attachments/assets/13b6a4c9-3f03-416f-9f0a-41853cb4d550" />
+<img width="1915" height="1090" alt="Screenshot 2026-12-07 150019" src="https://github.com/user-attachments/assets/3462fd6d-11b0-42fb-8b21-7659b2e5cf24" />
+<img width="1917" height="1091" alt="Screenshot 2026-12-07 150040" src="https://github.com/user-attachments/assets/0ec79ba0-c114-4088-af0d-9ce5cb1f2ed7" />
+<img width="1917" height="1088" alt="Screenshot 2026-12-07 150100" src="https://github.com/user-attachments/assets/dd999583-2559-4cb5-9d96-698693d6627d" />
 
-> Tempel screenshot hasil pengujian di bagian ini.
 
-1. Halaman registrasi
-2. Halaman login
-3. Dashboard
-4. Daftar artikel (user vs admin)
-5. Halaman profil
-6. Kelola pengguna (admin)
-7. Tabel `users` di phpMyAdmin
-
-## 9. Kesimpulan
-
-Isi sendiri.
