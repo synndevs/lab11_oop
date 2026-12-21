@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Nama** | Fachmi Amrullah|
+| **Nama** | |
 | **Kelas** | |
 | **NIM** | |
 | **Mata Kuliah** | Pemrograman Web |
