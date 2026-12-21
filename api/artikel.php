@@ -80,6 +80,8 @@ $db = null;
 try {
     $db = new Database();
 
+    requireApiLogin();
+
     if ($method === 'GET') {
         $data = $db->getArtikelForApi();
         apiResponse(200, ['success' => true, 'data' => $data]);
@@ -90,7 +92,6 @@ try {
         apiResponse(405, ['success' => false, 'message' => 'Method tidak diizinkan.']);
     }
 
-    requireApiLogin();
     requireCsrf();
 
     if ($method === 'POST') {

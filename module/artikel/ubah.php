@@ -32,6 +32,10 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
         $pesan = "Semua field wajib diisi.";
 
+    } elseif (mb_strlen($judul) > 200 || mb_strlen($kategori) > 100) {
+
+        $pesan = "Judul maksimal 200 karakter dan kategori maksimal 100 karakter.";
+
     } elseif (!in_array($status, ["Draft", "Publikasi"], true)) {
 
         $pesan = "Status tidak valid.";

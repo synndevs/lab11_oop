@@ -261,6 +261,31 @@ class Database
         return $berhasil ? $affected : false;
     }
 
+    // Pencarian judul + pagination untuk Daftar Artikel
+    public function searchArtikel($keyword, $page, $perPage = 10)
+    {
+        // % dan _ dari pengguna dicari sebagai teks biasa
+        $like = '%' . addcslashes($keyword, '%_\\') . '%';
+
+        $stmt = $this->conn->prepare("SELECT COUNT(*) AS total FROM artikel WHERE judul LIKE ?");
+        $stmt->bind_param("s", $like);
+        $stmt->execute();
+        $total = (int)$stmt->get_result()->fetch_assoc()["total"];
+        $stmt->close();
+
+        $offset = ($page - 1) * $perPage;
+        $stmt = $this->conn->prepare(
+            "SELECT id, judul, kategori, status FROM artikel
+             WHERE judul LIKE ? ORDER BY id DESC LIMIT ? OFFSET ?"
+        );
+        $stmt->bind_param("sii", $like, $perPage, $offset);
+        $stmt->execute();
+        $items = $stmt->get_result()->fetch_all(MYSQLI_ASSOC);
+        $stmt->close();
+
+        return ["items" => $items, "total" => $total];
+    }
+
     // Menutup koneksi
     public function close()
     {
