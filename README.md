@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Nama** | |
-| **Kelas** | |
-| **NIM** | |
+| **Nama** | Fachmi Amrullah |
+| **Kelas** | I251B |
+| **NIM** | 312510246 |
 | **Mata Kuliah** | Pemrograman Web |
 
 ---
